@@ -14,7 +14,7 @@ Apaixonado por tecnologia, desenvolvimento de software e resolução de problema
 ---
 
 ### 📫 Contatos  
-- **LinkedIn:** (www.linkedin.com/in/felipe-gabriel-b7180a292)  
+- **LinkedIn:** www.linkedin.com/in/felipe-gabriel-b7180a292
 - **Email:** felipegmarques32fg@gmail.com  
 
 ---
