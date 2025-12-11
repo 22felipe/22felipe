@@ -1,16 +1,20 @@
-## Hi there 👋
+## Olá, sou Felipe Gabriel 👋
 
-<!--
-**22felipe/22felipe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 Sobre mim  
+Sou estudante de **Ciência da Computação** na **Universidade Federal de Alagoas (UFAL)**.  
+Apaixonado por tecnologia, desenvolvimento de software e resolução de problemas.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Linguagens  
+- C  
+- Python  
+- Java  
+
+---
+
+### 📫 Contatos  
+- **LinkedIn:** (www.linkedin.com/in/felipe-gabriel-b7180a292)  
+- **Email:** felipegmarques32fg@gmail.com  
+
+---
